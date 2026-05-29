@@ -1,0 +1,14 @@
+site_name: "My Project Name"
+site_url: "https://your-project.readthedocs.io/"
+
+theme:
+  name: readthedocs
+
+nav:
+  - Home: index.md
+  - Guide: guide.md
+  - About: about.md
+
+markdown_extensions:
+  - toc:
+      permalink: true
