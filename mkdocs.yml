@@ -2,7 +2,7 @@ site_name: "33 Docs"
 site_url: "https://33Docs.readthedocs.io/"
 
 theme:
-  name: material
+  name: readthedocs
 
 nav:
   - Home: index.md
