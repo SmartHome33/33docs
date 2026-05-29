@@ -1,8 +1,8 @@
-site_name: "My Project Name"
-site_url: "https://your-project.readthedocs.io/"
+site_name: "33 Docs"
+site_url: "https://33Docs.readthedocs.io/"
 
 theme:
-  name: readthedocs
+  name: material
 
 nav:
   - Home: index.md
